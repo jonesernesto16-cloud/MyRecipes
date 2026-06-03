@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash">
+
+    <!-- Contenu centré verticalement -->
+    <LinearLayout
+        android:id="@+id/layoutSplashContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Cercle blanc autour du logo -->
+        <FrameLayout
+            android:layout_width="@dimen/splash_logo_size"
+            android:layout_height="@dimen/splash_logo_size"
+            android:background="@drawable/bg_logo_circle"
+            android:elevation="8dp">
+
+            <!-- Logo vectoriel -->
+            <ImageView
+                android:id="@+id/imgSplashLogo"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_logo"
+                android:contentDescription="@string/content_description_logo" />
+
+        </FrameLayout>
+
+        <!-- Espacement -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/margin_large" />
+
+        <!-- Nom de l'application -->
+        <TextView
+            android:id="@+id/tvSplashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/splash_title_size"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"
+            android:gravity="center" />
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/tvSplashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:text="@string/app_tagline"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/text_medium"
+            android:alpha="0.85"
+            android:gravity="center"
+            android:letterSpacing="0.03" />
+
+    </LinearLayout>
+
+    <!-- Indicateur de chargement en bas -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="@dimen/margin_huge"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ProgressBar
+            android:id="@+id/progressSplash"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:indeterminateTint="@color/text_white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:text="@string/splash_loading"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/text_small"
+            android:alpha="0.75" />
+
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── Application ───────────────────────────── -->
+    <string name="app_name">Cuisine Recipes</string>
+    <string name="app_tagline">Découvrez l\'art de cuisiner</string>
+
+    <!-- ── Splash ─────────────────────────────────── -->
+    <string name="splash_loading">Préparation en cours…</string>
+
+    <!-- ── Login ──────────────────────────────────── -->
+    <string name="login_title">Bon retour !</string>
+    <string name="login_subtitle">Connectez-vous pour accéder à vos recettes</string>
+    <string name="login_email_hint">Adresse email</string>
+    <string name="login_password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_no_account">Pas encore de compte ?</string>
+    <string name="login_register_link">S\'inscrire</string>
+    <string name="login_error_empty_fields">Veuillez remplir tous les champs</string>
+    <string name="login_error_invalid_email">Adresse email invalide</string>
+    <string name="login_error_invalid_credentials">Email ou mot de passe incorrect</string>
+
+    <!-- ── Register ───────────────────────────────── -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_subtitle">Rejoignez la communauté des cuisiniers</string>
+    <string name="register_username_hint">Nom d\'utilisateur</string>
+    <string name="register_email_hint">Adresse email</string>
+    <string name="register_password_hint">Mot de passe</string>
+    <string name="register_confirm_password_hint">Confirmer le mot de passe</string>
+    <string name="register_button">Créer mon compte</string>
+    <string name="register_already_account">Déjà un compte ?</string>
+    <string name="register_login_link">Se connecter</string>
+    <string name="register_error_empty_fields">Veuillez remplir tous les champs</string>
+    <string name="register_error_invalid_email">Adresse email invalide</string>
+    <string name="register_error_password_length">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="register_error_password_mismatch">Les mots de passe ne correspondent pas</string>
+    <string name="register_error_username_exists">Ce nom d\'utilisateur est déjà utilisé</string>
+    <string name="register_error_email_exists">Cette adresse email est déjà utilisée</string>
+    <string name="register_success">Compte créé avec succès !</string>
+
+    <!-- ── Home ───────────────────────────────────── -->
+    <string name="home_welcome">Bonjour, %s 👋</string>
+    <string name="home_subtitle">Que cuisinez-vous aujourd\'hui ?</string>
+    <string name="home_button_recipes">Voir les recettes</string>
+    <string name="home_button_add">Ajouter une recette</string>
+    <string name="home_logout">Déconnexion</string>
+
+    <!-- ── Liste des recettes ─────────────────────── -->
+    <string name="recipes_list_title">Nos Recettes</string>
+    <string name="recipes_list_empty">Aucune recette disponible.\nAjoutez votre première recette !</string>
+    <string name="recipes_prep_time">Préparation</string>
+    <string name="recipes_difficulty">Difficulté</string>
+
+    <!-- ── Détail d\'une recette ──────────────────── -->
+    <string name="detail_ingredients_title">Ingrédients</string>
+    <string name="detail_instructions_title">Préparation</string>
+    <string name="detail_prep_time_label">⏱ Temps de préparation</string>
+    <string name="detail_difficulty_label">👨‍🍳 Difficulté</string>
+
+    <!-- ── Ajouter une recette ────────────────────── -->
+    <string name="add_recipe_title">Nouvelle Recette</string>
+    <string name="add_recipe_name_hint">Nom de la recette</string>
+    <string name="add_recipe_prep_time_hint">Temps de préparation (ex: 30 min)</string>
+    <string name="add_recipe_difficulty_hint">Difficulté</string>
+    <string name="add_recipe_ingredients_hint">Ingrédients (un par ligne)</string>
+    <string name="add_recipe_instructions_hint">Étapes de préparation</string>
+    <string name="add_recipe_button">Enregistrer la recette</string>
+    <string name="add_recipe_success">Recette ajoutée avec succès !</string>
+    <string name="add_recipe_error_empty">Veuillez remplir tous les champs</string>
+    <string name="add_recipe_error_save">Erreur lors de la sauvegarde</string>
+
+    <!-- ── Suppression ────────────────────────────── -->
+    <string name="delete_dialog_title">Supprimer la recette</string>
+    <string name="delete_dialog_message">Voulez-vous vraiment supprimer cette recette ? Cette action est irréversible.</string>
+    <string name="delete_confirm">Supprimer</string>
+    <string name="delete_cancel">Annuler</string>
+    <string name="delete_success">Recette supprimée</string>
+
+    <!-- ── Déconnexion ────────────────────────────── -->
+    <string name="logout_dialog_title">Déconnexion</string>
+    <string name="logout_dialog_message">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="logout_confirm">Déconnexion</string>
+    <string name="logout_cancel">Annuler</string>
+
+    <!-- ── Difficulté ─────────────────────────────── -->
+    <string name="difficulty_easy">Facile</string>
+    <string name="difficulty_medium">Moyen</string>
+    <string name="difficulty_hard">Difficile</string>
+
+    <!-- ── Navigation ────────────────────────────── -->
+    <string name="nav_back">Retour</string>
+    <string name="content_description_recipe_image">Image de la recette</string>
+    <string name="content_description_logo">Logo Cuisine Recipes</string>
+
+</resources>

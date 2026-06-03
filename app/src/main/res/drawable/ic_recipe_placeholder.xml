@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Fond dégradé -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M0,0 L100,0 L100,100 L0,100 Z" />
+
+    <!-- Assiette -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M50,20 C33.43,20 20,33.43 20,50 C20,66.57 33.43,80 50,80 C66.57,80 80,66.57 80,50 C80,33.43 66.57,20 50,20 Z" />
+
+    <!-- Centre assiette -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M50,30 C38.95,30 30,38.95 30,50 C30,61.05 38.95,70 50,70 C61.05,70 70,61.05 70,50 C70,38.95 61.05,30 50,30 Z" />
+
+    <!-- Fourchette -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M38,15 L38,40 L36,40 L36,15 Z" />
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M34,15 L34,28 L32,28 L32,15 Z" />
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M42,15 L42,28 L40,28 L40,15 Z" />
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M32,28 L42,28 L42,32 L32,32 Z" />
+
+    <!-- Couteau -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M62,15 L64,15 L64,85 L62,85 Z" />
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M64,15 L68,22 L64,28 Z" />
+
+</vector>

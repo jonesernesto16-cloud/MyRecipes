@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── Couleurs principales ───────────────────── -->
+    <color name="orange_primary">#FF6F00</color>
+    <color name="orange_light">#FFA040</color>
+    <color name="orange_dark">#E65100</color>
+    <color name="orange_extra_light">#FFF3E0</color>
+
+    <!-- ── Couleurs de fond ───────────────────────── -->
+    <color name="white">#FFFFFF</color>
+    <color name="background_light">#F8F8F8</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_input">#F5F5F5</color>
+
+    <!-- ── Couleurs de texte ──────────────────────── -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_orange">#FF6F00</color>
+
+    <!-- ── Couleurs des badges de difficulté ─────── -->
+    <color name="difficulty_easy">#4CAF50</color>
+    <color name="difficulty_easy_bg">#E8F5E9</color>
+    <color name="difficulty_medium">#FF9800</color>
+    <color name="difficulty_medium_bg">#FFF3E0</color>
+    <color name="difficulty_hard">#F44336</color>
+    <color name="difficulty_hard_bg">#FFEBEE</color>
+
+    <!-- ── Couleurs utilitaires ───────────────────── -->
+    <color name="divider">#E0E0E0</color>
+    <color name="shadow">#1A000000</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="ripple_orange">#33FF6F00</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#388E3C</color>
+
+    <!-- ── Couleurs système ───────────────────────── -->
+    <color name="colorPrimary">#FF6F00</color>
+    <color name="colorPrimaryDark">#E65100</color>
+    <color name="colorAccent">#FFA040</color>
+
+</resources>

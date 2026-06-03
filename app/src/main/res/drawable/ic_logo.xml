@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Fond circulaire orange -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M60,0 C93.14,0 120,26.86 120,60 C120,93.14 93.14,120 60,120 C26.86,120 0,93.14 0,60 C0,26.86 26.86,0 60,0 Z" />
+
+    <!-- Corps de la casserole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,50 L90,50 L85,80 L35,80 Z" />
+
+    <!-- Bord supérieur de la casserole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,44 L92,44 L92,52 L28,52 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"/>
+
+    <!-- Manche de la casserole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,48 L105,45 L105,55 L90,54 Z" />
+
+    <!-- Vapeur gauche -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,38 C45,38 43,32 45,28 C47,24 45,20 45,20"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillAlpha="0"/>
+
+    <!-- Vapeur centre -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,38 C60,38 58,32 60,28 C62,24 60,20 60,20"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillAlpha="0"/>
+
+    <!-- Vapeur droite -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,38 C75,38 73,32 75,28 C77,24 75,20 75,20"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillAlpha="0"/>
+
+</vector>

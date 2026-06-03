@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <!-- ── Toolbar ────────────────────────────────── -->
+    <RelativeLayout
+        android:id="@+id/layoutAddToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/orange_primary"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btnAddBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="8dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/nav_back"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="@string/add_recipe_title"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/text_large"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+    <!-- ── Formulaire scrollable ──────────────────── -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/layoutAddToolbar"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_padding_large">
+
+            <!-- ── Section Images ─────────────────── -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/margin_medium"
+                android:elevation="4dp"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardBackgroundColor="@color/white"
+                xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding_large">
+
+                    <!-- Titre section images -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="@dimen/margin_medium">
+
+                        <View
+                            android:layout_width="4dp"
+                            android:layout_height="20dp"
+                            android:background="@color/orange_primary"
+                            android:layout_marginEnd="10dp" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Photos de la recette"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/text_medium"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvImageCount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0/5"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="@dimen/text_small" />
+
+                    </LinearLayout>
+
+                    <!-- RecyclerView miniatures horizontales -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerViewThumbnails"
+                        android:layout_width="match_parent"
+                        android:layout_height="90dp"
+                        android:orientation="horizontal"
+                        android:visibility="gone"
+                        android:layout_marginBottom="@dimen/margin_medium" />
+
+                    <!-- Bouton ajouter image -->
+                    <RelativeLayout
+                        android:id="@+id/btnAddImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_add_image"
+                        android:clickable="true"
+                        android:focusable="true">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <ImageView
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                android:src="@drawable/ic_add"
+                                android:contentDescription="@null"
+                                app:tint="@color/orange_primary" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="Ajouter des photos"
+                                android:textColor="@color/orange_primary"
+                                android:textSize="@dimen/text_body"
+                                android:textStyle="bold" />
+
+                        </LinearLayout>
+
+                    </RelativeLayout>
+
+                    <!-- Conseil -->
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="💡 Appui long sur une photo pour la définir comme image principale"
+                        android:textColor="@color/text_hint"
+                        android:textSize="@dimen/text_small"
+                        android:lineSpacingMultiplier="1.3" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- ── Carte formulaire ────────────────── -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:elevation="4dp"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardBackgroundColor="@color/white"
+                xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/screen_padding_large">
+
+                    <!-- Nom -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nom de la recette *"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/etAddName"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/add_recipe_name_hint"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:inputType="textCapSentences"
+                        android:paddingStart="@dimen/input_padding_horizontal"
+                        android:paddingEnd="@dimen/input_padding_horizontal"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"
+                        android:layout_marginBottom="@dimen/input_margin_bottom" />
+
+                    <!-- Temps de préparation -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Temps de préparation *"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/etAddPrepTime"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/add_recipe_prep_time_hint"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:inputType="text"
+                        android:paddingStart="@dimen/input_padding_horizontal"
+                        android:paddingEnd="@dimen/input_padding_horizontal"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"
+                        android:layout_marginBottom="@dimen/input_margin_bottom" />
+
+                    <!-- Difficulté -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Difficulté *"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="@dimen/input_margin_bottom">
+
+                        <TextView
+                            android:id="@+id/btnDifficultyEasy"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="6dp"
+                            android:background="@drawable/bg_difficulty_easy"
+                            android:text="@string/difficulty_easy"
+                            android:textColor="@color/difficulty_easy"
+                            android:textSize="@dimen/text_body"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <TextView
+                            android:id="@+id/btnDifficultyMedium"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="3dp"
+                            android:layout_marginEnd="3dp"
+                            android:background="@drawable/bg_difficulty_medium"
+                            android:text="@string/difficulty_medium"
+                            android:textColor="@color/difficulty_medium"
+                            android:textSize="@dimen/text_body"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                        <TextView
+                            android:id="@+id/btnDifficultyHard"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="6dp"
+                            android:background="@drawable/bg_difficulty_hard"
+                            android:text="@string/difficulty_hard"
+                            android:textColor="@color/difficulty_hard"
+                            android:textSize="@dimen/text_body"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:clickable="true"
+                            android:focusable="true" />
+
+                    </LinearLayout>
+
+                    <!-- Ingrédients -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Ingrédients *"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/etAddIngredients"
+                        android:layout_width="match_parent"
+                        android:layout_height="140dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/add_recipe_ingredients_hint"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:paddingStart="@dimen/input_padding_horizontal"
+                        android:paddingEnd="@dimen/input_padding_horizontal"
+                        android:paddingTop="12dp"
+                        android:gravity="top|start"
+                        android:layout_marginBottom="@dimen/input_margin_bottom" />
+
+                    <!-- Instructions -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Étapes de préparation *"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <EditText
+                        android:id="@+id/etAddInstructions"
+                        android:layout_width="match_parent"
+                        android:layout_height="180dp"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/add_recipe_instructions_hint"
+                        android:textColorHint="@color/text_hint"
+                        android:textColor="@color/text_primary"
+                        android:textSize="@dimen/text_body"
+                        android:inputType="textMultiLine|textCapSentences"
+                        android:paddingStart="@dimen/input_padding_horizontal"
+                        android:paddingEnd="@dimen/input_padding_horizontal"
+                        android:paddingTop="12dp"
+                        android:gravity="top|start"
+                        android:layout_marginBottom="@dimen/margin_large" />
+
+                    <!-- Erreur -->
+                    <TextView
+                        android:id="@+id/tvAddError"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/margin_medium"
+                        android:textColor="@color/error_red"
+                        android:textSize="@dimen/text_small"
+                        android:gravity="center"
+                        android:visibility="gone" />
+
+                    <!-- Bouton Enregistrer -->
+                    <Button
+                        android:id="@+id/btnSaveRecipe"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_height"
+                        android:background="@drawable/bg_button_primary"
+                        android:text="@string/add_recipe_button"
+                        android:textColor="@color/text_white"
+                        android:textSize="@dimen/text_medium"
+                        android:textStyle="bold"
+                        android:stateListAnimator="@null" />
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

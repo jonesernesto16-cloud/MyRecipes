@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── Thème principal de l'application ──────── -->
+    <style name="Theme.recettes" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Couleurs principales -->
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryDark">@color/orange_dark</item>
+        <item name="colorAccent">@color/orange_light</item>
+
+        <!-- Fond de l'application -->
+        <item name="android:windowBackground">@color/background_light</item>
+
+        <!-- Barre de statut -->
+        <item name="android:statusBarColor">@color/orange_dark</item>
+
+        <!-- Texte -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Transitions -->
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+
+    <!-- ── Thème Splash ────────────── -->
+    <style name="Theme.recettes.Splash" parent="Theme.recettes">
+        <item name="android:windowBackground">@color/orange_primary</item>
+        <item name="android:statusBarColor">@color/orange_dark</item>
+        <item name="android:navigationBarColor">@color/orange_primary</item>
+    </style>
+
+    <!-- ── Définitions intermédiaires pour éviter les erreurs AAPT ── -->
+    <style name="Widget.recettes" parent="android:Widget" />
+    <style name="Widget.recettes.Button" parent="Widget.AppCompat.Button" />
+
+    <!-- ── Style des boutons principaux ──────────── -->
+    <!-- Ajout du parent explicite pour éviter la recherche de Widget.recettes.Button -->
+    <style name="Widget.recettes.Button.Primary" parent="Widget.recettes.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:textSize">@dimen/text_medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:gravity">center</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- ── Style des champs de saisie ────────────── -->
+    <style name="Widget.recettes.InputField" parent="Widget.AppCompat.EditText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/input_height</item>
+        <item name="android:background">@drawable/bg_input_field</item>
+        <item name="android:paddingStart">@dimen/input_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/input_padding_horizontal</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+    <!-- ── Style titre de section ────────────────── -->
+    <style name="Widget.recettes.SectionTitle" parent="android:Widget.TextView">
+        <item name="android:textSize">@dimen/text_large</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <!-- ── Toolbar ────────────────────────────────── -->
+    <style name="Widget.recettes.Toolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/orange_primary</item>
+        <item name="titleTextColor">@color/text_white</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+</resources>
